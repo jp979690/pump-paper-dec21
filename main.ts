@@ -21,6 +21,8 @@ const MIN_REAL_SOL = LAMPORTS_PER_SOL / 4n;
 const MIN_BUYERS = 6;
 const MIN_BUYS = 8;
 const MAX_AGE_SLOTS = 900;
+// Second look: take-profit at +55% rather than +80% — fresh
+// curves that stall after a first leg rarely offer a second.
 const TAKE_PROFIT = 1.55;
 const STOP_LOSS = 0.68;
 const HOLD_SLOTS = 2400;
