@@ -13,6 +13,9 @@
 
 import { LAMPORTS_PER_SOL, runBot, type OrderInput } from './vendor/makefun-bot.ts';
 
+// Revision pass: stake raised from 0.02 to 0.05 SOL so a
+// round trip clears fees with room to spare, and the buyer
+// count gate added after single-wallet pumps kept qualifying.
 const STAKE = LAMPORTS_PER_SOL / 20n;
 const MIN_REAL_SOL = LAMPORTS_PER_SOL / 4n;
 const MIN_BUYERS = 6;
